@@ -1,0 +1,26 @@
+{
+  "name": "taskflow-server",
+  "version": "1.0.0",
+  "description": "Backend for TaskFlow – simple task management app using Express and JSON storage.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "express",
+    "tasks",
+    "api",
+    "json-storage"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
+
